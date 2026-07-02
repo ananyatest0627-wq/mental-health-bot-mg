@@ -13,26 +13,6 @@ This update keeps the existing app behavior intact — including **auto-scroll d
 
 ---
 
-## ✅ What was preserved
-
-The following parts were intentionally kept working as before:
-
-- language selection flow
-- chat-style interaction
-- auto-scroll behavior
-- score out of 10 flow
-- breathing exercise
-- grounding exercise
-- gratitude prompt
-- simple reset activity
-- bubble focus game
-- affirmation jar game
-- English and Hindi support
-
-No existing feature was removed.
-
----
-
 ## 🆕 New features added
 
 ### 1. User type selection after language choice
@@ -96,8 +76,6 @@ The same official support list is also used when the app shows resources.
 
 The new question banks were written to stay appropriate for a school project presentation:
 
-- no 18+ questions
-- no explicit adult content
 - supportive, counsellor-style wording
 - simple language for easy understanding
 - category-focused emotional wellbeing questions rather than diagnosis
