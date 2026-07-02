@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#8fd4a4">
+    <title>Mental Health Assistant - मानसिक स्वास्थ्य सहायक</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Language Selection Screen -->
+    <div class="language-screen" id="languageScreen">
+        <div class="language-container">
+            <div class="screen-actions">
+                <details class="emergency-menu emergency-menu--screen" data-emergency-menu>
+                    <summary data-emergency-label>Emergency Help</summary>
+                    <div class="emergency-dropdown" data-emergency-dropdown></div>
+                </details>
+            </div>
+            <div class="brain-icon-large">🧠</div>
+            <h1>Mental Health Assistant (Manosakha)</h1>
+            <h2>मानसिक स्वास्थ्य सहायक (मनोसखा)</h2>
+            <p class="language-subtitle">Please select your preferred language<br>कृपया अपनी पसंदीदा भाषा चुनें</p>
+
+            <div class="language-buttons">
+                <button class="language-btn" onclick="selectLanguage('en')">
+                    <span class="lang-flag">🇬🇧</span>
+                    <span class="lang-name">English</span>
+                </button>
+                <button class="language-btn" onclick="selectLanguage('hi')">
+                    <span class="lang-flag">🇮🇳</span>
+                    <span class="lang-name">हिन्दी (Hindi)</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- User Category Selection Screen -->
+    <div class="language-screen" id="categoryScreen" style="display: none;">
+        <div class="language-container category-container">
+            <div class="screen-actions">
+                <details class="emergency-menu emergency-menu--screen" data-emergency-menu>
+                    <summary data-emergency-label>Emergency Help</summary>
+                    <div class="emergency-dropdown" data-emergency-dropdown></div>
+                </details>
+            </div>
+            <div class="brain-icon-large">🌿</div>
+            <h1 id="categoryTitle">Select user type</h1>
+            <p class="language-subtitle" id="categorySubtitle">Choose the group that fits best so the app can ask more relevant questions.</p>
+
+            <div class="language-buttons category-buttons">
+                <button class="language-btn category-btn" onclick="selectUserCategory('student')" id="categoryStudent"></button>
+                <button class="language-btn category-btn" onclick="selectUserCategory('workingProfessional')" id="categoryWorking"></button>
+                <button class="language-btn category-btn" onclick="selectUserCategory('seniorCitizen')" id="categorySenior"></button>
+                <button class="language-btn category-btn" onclick="selectUserCategory('general')" id="categoryGeneral"></button>
+            </div>
+
+            <button class="back-link-btn" onclick="goBackToLanguage()" id="categoryBackBtn">← Back</button>
+        </div>
+    </div>
+
+    <!-- Main Chat Interface -->
+    <div class="container" id="mainContainer" style="display: none;">
+        <div class="chat-wrapper">
+            <!-- Header -->
+            <div class="header">
+                <div class="header-actions">
+                    <details class="emergency-menu" data-emergency-menu>
+                        <summary id="emergencyMenuLabel" data-emergency-label>Emergency Help</summary>
+                        <div class="emergency-dropdown" id="emergencyDropdown" data-emergency-dropdown></div>
+                    </details>
+                </div>
+                <div class="brain-icon">🧠</div>
+                <h1 id="headerTitle">Mental Health Assistant</h1>
+                <p class="subtitle" id="headerSubtitle">Answer a few questions to assess your mental wellbeing</p>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressBar"></div>
+                    </div>
+                    <span class="progress-text" id="progressText">Question 1 of 5</span>
+                </div>
+            </div>
+
+            <!-- Chat Area -->
+            <div class="chat-area" id="chatArea" aria-live="polite" aria-label="Mental health chat">
+                <!-- Messages will be added here dynamically -->
+            </div>
+
+            <!-- Input Area (for typing responses) -->
+            <div class="input-area" id="inputArea" style="display: none;">
+                <input type="text" id="userInput" placeholder="Type your response here...">
+                <button id="sendBtn">Send</button>
+            </div>
+
+            <!-- Options Area (for button choices) -->
+            <div class="options-area" id="optionsArea">
+                <!-- Option buttons will be added here dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <script src="question-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
